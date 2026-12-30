@@ -1,0 +1,93 @@
+Көк Ту: авторы и лицензии для монтажей hard, epic, poster (форматы 9x16 и 16x9)
+
+Этот список (раздел «Фото и видео» и нужные строки из разделов «Музыка» и «Звуки») вставляйте в описание ролика.
+Все снимки и видео изменены: вырезаны, перерисованы мазками, анимированы и смонтированы.
+Портреты по снимкам CC BY-SA распространяются на условиях той же лицензии. Это относится и к роликам, где они есть.
+
+ФОТО И ВИДЕО (из раздела «Авторы съёмки» на сайте)
+- Беркут: Juan Lacruz, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  https://commons.wikimedia.org/wiki/File:AguilaReal1.jpg
+- Беркутчи: Altaihunters, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Kazakh_Eagle_Hunter.JPG
+- Сайгак: ZDF, Terra X, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://commons.wikimedia.org/wiki/File:Die_R%C3%BCsselnasen_der_Saiga-Antilopen.webm
+- Джигит: Jeremy T. Lock, общественное достояние
+  https://commons.wikimedia.org/wiki/File:Equestrian_heritage,_Kazakhstan.JPEG
+- Қыз қуу: Jeremy T. Lock, общественное достояние
+  https://commons.wikimedia.org/wiki/File:Catchthegirl.JPG
+- Сәукеле: Bill Ingalls, NASA, общественное достояние
+  https://commons.wikimedia.org/wiki/File:ISS-34_Women_in_ceremonial_Kazakh_dress.jpg
+- Домбра: Ken and Nyetta, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  https://commons.wikimedia.org/wiki/File:Singing_in_the_Yurt_at_Nowruz_Flickr.webm
+- Золотой человек: Nurken, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  https://commons.wikimedia.org/wiki/File:Golden_Man,_Almaty_Central_State_Museum_of_Kazakhstan.jpg
+- Бой на клинках, движения: «People Practicing Fencing», cottonbro studio, Pexels License https://www.pexels.com/license/
+  https://www.pexels.com/video/people-practicing-fencing-6832366/
+  В исходном видео спортсмены-фехтовальщики; костюмы и оружие обоих бойцов нарисованы.
+- Образец костюма батыра: фото primeminister.kz (13-14 августа 2025, Северо-Казахстанская область),
+  CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://primeminister.kz/ru/news/nasledie-i-sovremennost-pravitelstvo-rk-ukreplyaet-pozitsii-kazakhstana-v-mirovoy-kulture-i-turizme-30395
+- Только для прежних роликов в old/ (старый бой), cottonbro, Pexels License:
+  https://www.pexels.com/video/man-having-a-battle-with-a-woman-7777386/
+  https://www.pexels.com/video/people-wearing-costume-having-a-fight-7777758/
+- Солнцеголовый: Tokatosha, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  https://commons.wikimedia.org/wiki/File:Tamgaly_Petroglyphs_Human_Figures_Kazakhstan.jpg
+- Танцоры на скале: Kiwiodysee, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Tamgaly_Dancers.JPG
+- Охота на скале: Ken and Nyetta, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  https://commons.wikimedia.org/wiki/File:Horned_animals_with_human_hunters_in_late_bronze_age_petroglyph_at_Tangaly,_Kazakhstan.jpg
+- Снежный барс: Fiver, der Hellseher, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  https://commons.wikimedia.org/wiki/File:Schneeleopard_(Zoo_Dresden)_(7).webm
+- Бег барса: Gregory Wilson, National Geographic, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+  https://commons.wikimedia.org/wiki/File:Cheetahs_on_the_Edge_(Director%27s_Cut).webm
+- Голова бегущего барса: Mark Dumont, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  https://commons.wikimedia.org/wiki/File:Snow_leopard_running.jpg
+- Рык барса: Eric Kilby, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+  https://commons.wikimedia.org/wiki/File:Snow_Leopard_Closeup_Yawn_(18027470998).jpg
+
+ПЕСНИ АРТИСТОВ (файлы hard-*-song.mp4, epic-*-song.mp4, poster-*-song.mp4 и всё в папке songs/)
+Это чужие произведения: права принадлежат артистам и их правообладателям.
+Перед публикацией нужно их разрешение. Без него выкладывать ролики с этими записями нельзя.
+- hard-*-song.mp4: «Barajatr», dudeontheguitar и dododowson. Отрывок с 0:22.73.
+- epic-*-song.mp4: «Uıde», Darkhan Juzz. Отрывок с 1:35.14.
+Файлы и тексты песен предоставлены пользователем. Тексты песен (songs/*.txt, *.lrc и надписи
+в роликах -song) тоже принадлежат авторам песен; разрешение нужно и на них.
+- poster-*-song.mp4: «qonaqta», dudeontheguitar. Отрывок с 1:04.71.
+
+МУЗЫКА (только в hard-9x16.mp4, hard-16x9.mp4, epic-*.mp4 и poster-*.mp4 без суффиксов -sfx и -song)
+- hard: «Phonk sample», Zanahary, CC0. Ускорено до 148 BPM.
+  https://commons.wikimedia.org/wiki/File:Phonk_sample.ogg
+- hard: «Horde War Drums», William Hector, CC0.
+  https://opengameart.org/content/horde-war-drums-loop
+- epic: «Master of Dombra», Ербол Акпанов, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), отрывок с 11:00.
+  https://commons.wikimedia.org/wiki/File:Master_of_Dombra.webm
+  Название самого кюя на странице не указано; перед коммерческим использованием это стоит проверить.
+- poster: «Sparta», Arulo, Mixkit Stock Music Free License (не Creative Commons: можно в соцсетях и на сайте, нельзя на ТВ и радио).
+  https://mixkit.co/free-stock-music/mood/dark/  лицензия: https://mixkit.co/license/modal/musicFree/
+
+ЗВУКИ (во всех роликах, набор в каждом свой; в версиях с песней они приглушены)
+- «Eagle», GrayEpic, CC0. https://freesound.org/people/GrayEpic/sounds/697363/
+- Mixkit Sound Effects Free License (https://mixkit.co/license/):
+  «Cinematic whoosh fast transition» https://mixkit.co/free-sound-effects/whoosh/
+  «Epic movie impact» https://mixkit.co/free-sound-effects/impact/
+  «Short bass hit» https://mixkit.co/free-sound-effects/drum/
+  «Wind in the top of the mountain» https://mixkit.co/free-sound-effects/wind/
+  «Horse fast gallop in the dirt» https://mixkit.co/free-sound-effects/horse/
+  «Big wild lion growl» https://mixkit.co/free-sound-effects/lion/ (рык барса в роликах: это лев, художественный эффект)
+
+ШРИФТЫ для слов песни (нарисованы в кадре), все под SIL Open Font License 1.1, взяты из репозитория Google Fonts
+(https://github.com/google/fonts); файлы и тексты лицензий в fonts/:
+- hard: Oswald (OFL-Oswald.txt)
+- epic: Vollkorn SC (OFL-VollkornSC.txt)
+- poster: Rubik Mono One (OFL-RubikMonoOne.txt)
+- KokTuRune (OFL.txt, OFL-Tota.txt): только в роликах -song прежней сборки.
+
+ЗВОН КЛИНКОВ И ВЗМАХИ (бой на саблях): синтезированы программой монтажа
+из синусоид и шума, чужих записей в них нет.
+
+Версии *-sfx.mp4 без музыки: в них можно добавить песню из библиотеки TikTok или Instagram.
+Бизнес-аккаунтам обычная музыкальная библиотека недоступна.
+
+РОЛИК «КАК СДЕЛАН АКБОКЕН» (process-akboken-*.mp4)
+Видео сайгаков: ZDF, Terra X, CC BY 4.0; дрон, заказник «Орда», Wikimedia Commons.
+Музыка: Phonk sample, Zanahary, CC0. Шрифт: Rubik, OFL.
