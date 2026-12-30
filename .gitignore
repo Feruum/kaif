@@ -6,3 +6,12 @@ __pycache__/
 edits/abu-dhabi-plaza-qonaqta-9x16.mp4
 # старая упаковка скилла, свежая версия в skill/scene-flight
 edits/proba/scene-flight.skill
+# что получается при рендере исходников
+ishodniki/**/out/
+ishodniki/**/st*/
+ishodniki/**/prof-*/
+ishodniki/**/raw*
+ishodniki/tunnin/s*.jpg
+ishodniki/polet-hard/proof/*.wav
+ishodniki/polet-hard/proof/*.mp4
+ishodniki/polet-hard/proof/snd*/

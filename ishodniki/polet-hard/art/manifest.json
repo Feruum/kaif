@@ -1,0 +1,749 @@
+{
+ "pieces": {
+  "tulip-1": {
+   "size": [
+    691,
+    1300
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     373,
+     1292
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:О. Чурюк Тюльпан Шренка 3.jpg",
+     "author": "Viktor Yepishin",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%A7%D1%83%D1%80%D1%8E%D0%BA_%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0_3.jpg"
+    }
+   ],
+   "file": "tulip-1.webp"
+  },
+  "tulip-2": {
+   "size": [
+    714,
+    1600
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     204,
+     1592
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Балка Березова Tulipa gesneriana (T. shrenkii, T.suaveolens) червоний.jpg",
+     "author": "GalinaGouz",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg"
+    }
+   ],
+   "file": "tulip-2.webp"
+  },
+  "tulip-3": {
+   "size": [
+    681,
+    1600
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     493,
+     1592
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Дикие тюльпаны.jpg",
+     "author": "Александра Зайцева",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D0%BA%D0%B8%D0%B5_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B.jpg"
+    },
+    {
+     "title": "File:Балка Березова Tulipa gesneriana (T. shrenkii, T.suaveolens) червоний.jpg",
+     "author": "GalinaGouz",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg"
+    }
+   ],
+   "file": "tulip-3.webp"
+  },
+  "tulip-4": {
+   "size": [
+    1149,
+    1500
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     700,
+     1492
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Tulipa kaufmanniana 'Giuseppe Verdi' 2015 02.jpg",
+     "author": "Retired electrician",
+     "licence": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tulipa_kaufmanniana_%27Giuseppe_Verdi%27_2015_02.jpg"
+    },
+    {
+     "title": "File:Балка Березова Tulipa gesneriana (T. shrenkii, T.suaveolens) червоний.jpg",
+     "author": "GalinaGouz",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg"
+    }
+   ],
+   "file": "tulip-4.webp"
+  },
+  "tulip-5": {
+   "size": [
+    1375,
+    1450
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     494,
+     1442
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Балка Березова Tulipa gesneriana (T. shrenkii, T.suaveolens) червоний.jpg",
+     "author": "GalinaGouz",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg"
+    },
+    {
+     "title": "File:О. Чурюк Тюльпан Шренка 3.jpg",
+     "author": "Viktor Yepishin",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%A7%D1%83%D1%80%D1%8E%D0%BA_%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0_3.jpg"
+    },
+    {
+     "title": "File:Донузлав, дикий тюльпан.JPG",
+     "author": "Olgacrimea",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BD%D1%83%D0%B7%D0%BB%D0%B0%D0%B2,_%D0%B4%D0%B8%D0%BA%D0%B8%D0%B9_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD.JPG"
+    }
+   ],
+   "file": "tulip-5.webp"
+  },
+  "tulips-row": {
+   "size": [
+    3200,
+    1571
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1600,
+     1571
+    ],
+    "solid_from_y": 1127
+   },
+   "sources": [
+    {
+     "title": "File:Балка Березова Tulipa gesneriana (T. shrenkii, T.suaveolens) червоний.jpg",
+     "author": "GalinaGouz",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg"
+    },
+    {
+     "title": "File:О. Чурюк Тюльпан Шренка 3.jpg",
+     "author": "Viktor Yepishin",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%A7%D1%83%D1%80%D1%8E%D0%BA_%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0_3.jpg"
+    },
+    {
+     "title": "File:Донузлав, дикий тюльпан.JPG",
+     "author": "Olgacrimea",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BD%D1%83%D0%B7%D0%BB%D0%B0%D0%B2,_%D0%B4%D0%B8%D0%BA%D0%B8%D0%B9_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD.JPG"
+    },
+    {
+     "title": "File:Дикие тюльпаны.jpg",
+     "author": "Александра Зайцева",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D0%BA%D0%B8%D0%B5_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B.jpg"
+    },
+    {
+     "title": "File:Tulipa kaufmanniana 'Giuseppe Verdi' 2015 02.jpg",
+     "author": "Retired electrician",
+     "licence": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tulipa_kaufmanniana_%27Giuseppe_Verdi%27_2015_02.jpg"
+    }
+   ],
+   "file": "tulips-row.webp"
+  },
+  "shanyrak": {
+   "size": [
+    2400,
+    2400
+   ],
+   "alpha": true,
+   "anchors": {
+    "centre": [
+     1200,
+     1200
+    ],
+    "ring_outer_radius": 853,
+    "ring_inner_radius": 773,
+    "spoke_radius": 1194
+   },
+   "sources": [
+    {
+     "title": "File:Mongolian Shanyrak, Altai, Russia.jpg",
+     "author": "Alexandr frolov",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mongolian_Shanyrak,_Altai,_Russia.jpg"
+    }
+   ],
+   "file": "shanyrak.webp"
+  },
+  "yurt-in": {
+   "size": [
+    3600,
+    1984
+   ],
+   "alpha": false,
+   "anchors": {
+    "door": {
+     "x": 2505,
+     "y": 953,
+     "w": 206,
+     "h": 380
+    },
+    "crown_centre": [
+     1743,
+     283
+    ],
+    "floor_line": 1360
+   },
+   "sources": [
+    {
+     "title": "File:Jurte von innen.jpg",
+     "author": "HaSe",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jurte_von_innen.jpg"
+    }
+   ],
+   "file": "yurt-in.webp"
+  },
+  "frame-2": {
+   "size": [
+    1886,
+    2400
+   ],
+   "alpha": true,
+   "anchors": {
+    "opening": {
+     "x": 444,
+     "y": 429,
+     "w": 1023,
+     "h": 1500
+    }
+   },
+   "sources": [
+    {
+     "title": "File:Konrad Barth Vergolderrahmen.JPG",
+     "author": "David Kornowski",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Konrad_Barth_Vergolderrahmen.JPG"
+    }
+   ],
+   "file": "frame-2.webp"
+  },
+  "frame-1": {
+   "size": [
+    2400,
+    2051
+   ],
+   "alpha": true,
+   "anchors": {
+    "opening": {
+     "x": 342,
+     "y": 345,
+     "w": 1722,
+     "h": 1363
+    }
+   },
+   "sources": [
+    {
+     "title": "File:Cornice veneziana secolo XVII.jpg",
+     "author": "Jeldris",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cornice_veneziana_secolo_XVII.jpg"
+    }
+   ],
+   "file": "frame-1.webp"
+  },
+  "camera": {
+   "size": [
+    861,
+    1200
+   ],
+   "alpha": true,
+   "anchors": {
+    "wrist_bottom": [
+     430,
+     1192
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Hand holding Fujifilm X100V camera.jpg",
+     "author": "Shixart1985",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hand_holding_Fujifilm_X100V_camera.jpg"
+    }
+   ],
+   "file": "camera.webp"
+  },
+  "cloud-1": {
+   "size": [
+    1116,
+    1108
+   ],
+   "alpha": true,
+   "anchors": {
+    "centre": [
+     558,
+     554
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:White Cumulus Clouds against Blue Sky (4).jpg",
+     "author": "Lance Vanlewen",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_(4).jpg"
+    }
+   ],
+   "file": "cloud-1.webp"
+  },
+  "cloud-2": {
+   "size": [
+    1516,
+    1192
+   ],
+   "alpha": true,
+   "anchors": {
+    "centre": [
+     758,
+     596
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:White Cumulus Clouds against Blue Sky with Sun Shining.jpg",
+     "author": "Lance Vanlewen",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_with_Sun_Shining.jpg"
+    }
+   ],
+   "file": "cloud-2.webp"
+  },
+  "cloud-3": {
+   "size": [
+    1416,
+    616
+   ],
+   "alpha": true,
+   "anchors": {
+    "centre": [
+     708,
+     308
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:White Cumulus Clouds against Blue Sky (2).jpg",
+     "author": "Lance Vanlewen",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_(2).jpg"
+    }
+   ],
+   "file": "cloud-3.webp"
+  },
+  "cloud-4": {
+   "size": [
+    1316,
+    858
+   ],
+   "alpha": true,
+   "anchors": {
+    "centre": [
+     658,
+     429
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:White Cumulus Clouds against Blue Sky.jpg",
+     "author": "Lance Vanlewen",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky.jpg"
+    }
+   ],
+   "file": "cloud-4.webp"
+  },
+  "felt": {
+   "size": [
+    3200,
+    2000
+   ],
+   "alpha": false,
+   "anchors": {
+    "centre_panel": [
+     0,
+     240,
+     3200,
+     1520
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:20240404 152902 Syrmaq Astana-KazNatMus 301dpi.jpg",
+     "author": "User:Zenwort",
+     "licence": "Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:20240404_152902_Syrmaq_Astana-KazNatMus_301dpi.jpg"
+    },
+    {
+     "title": "File:Кездеме, тукаба, жибек, жүн жип.jpg",
+     "author": "Unknown authorUnknown author",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%B7%D0%B4%D0%B5%D0%BC%D0%B5,_%D1%82%D1%83%D0%BA%D0%B0%D0%B1%D0%B0,_%D0%B6%D0%B8%D0%B1%D0%B5%D0%BA,_%D0%B6%D2%AF%D0%BD_%D0%B6%D0%B8%D0%BF.jpg"
+    }
+   ],
+   "file": "felt.webp"
+  },
+  "peaks": {
+   "size": [
+    3200,
+    1460
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1600,
+     1460
+    ],
+    "summit": [
+     1576,
+     34
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Пик Талгар.JPG",
+     "author": "Kalabaha1969",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D0%BA_%D0%A2%D0%B0%D0%BB%D0%B3%D0%B0%D1%80.JPG"
+    }
+   ],
+   "file": "peaks.webp"
+  },
+  "hills": {
+   "size": [
+    3200,
+    1346
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1600,
+     1346
+    ],
+    "ridge_min_y": 18,
+    "ridge_at_centre": 55
+   },
+   "sources": [
+    {
+     "title": "File:Казахстан, плато Ассы (4).jpg",
+     "author": "ElenaLitera",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD,_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B_(4).jpg"
+    }
+   ],
+   "file": "hills.webp"
+  },
+  "steppe": {
+   "size": [
+    3200,
+    2000
+   ],
+   "alpha": false,
+   "anchors": {
+    "horizon_y": 641,
+    "ground": [
+     1600,
+     961
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Горы Алтын-Эмель.jpg",
+     "author": "Arba Travel",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D1%8B_%D0%90%D0%BB%D1%82%D1%8B%D0%BD-%D0%AD%D0%BC%D0%B5%D0%BB%D1%8C.jpg"
+    }
+   ],
+   "file": "steppe.webp"
+  },
+  "lake": {
+   "size": [
+    3200,
+    2000
+   ],
+   "alpha": false,
+   "anchors": {
+    "waterline_y": 1250
+   },
+   "sources": [
+    {
+     "title": "File:Алматинская область, озеро Каинды, 2023-05-07 02.jpg",
+     "author": "Bok",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%B8%D0%BD%D0%B4%D1%8B,_2023-05-07_02.jpg"
+    }
+   ],
+   "file": "lake.webp"
+  },
+  "grass-row": {
+   "size": [
+    3200,
+    1080
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1600,
+     1080
+    ],
+    "solid_from_y": 1020
+   },
+   "sources": [
+    {
+     "title": "File:Stipa capillata sl17.jpg",
+     "author": "Stefan.lefnaer",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Stipa_capillata_sl17.jpg"
+    },
+    {
+     "title": "File:Stipa capillata sl15.jpg",
+     "author": "Stefan.lefnaer",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Stipa_capillata_sl15.jpg"
+    }
+   ],
+   "file": "grass-row.webp"
+  },
+  "dust-1": {
+   "size": [
+    2000,
+    1100
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1000,
+     902
+    ]
+   },
+   "sources": [
+    {
+     "title": "procedurally painted (no photo)",
+     "author": "-",
+     "licence": "own work",
+     "url": ""
+    }
+   ],
+   "file": "dust-1.webp"
+  },
+  "dust-2": {
+   "size": [
+    2200,
+    900
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1100,
+     738
+    ]
+   },
+   "sources": [
+    {
+     "title": "procedurally painted (no photo)",
+     "author": "-",
+     "licence": "own work",
+     "url": ""
+    }
+   ],
+   "file": "dust-2.webp"
+  },
+  "dust-3": {
+   "size": [
+    1400,
+    1200
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     700,
+     983
+    ]
+   },
+   "sources": [
+    {
+     "title": "procedurally painted (no photo)",
+     "author": "-",
+     "licence": "own work",
+     "url": ""
+    }
+   ],
+   "file": "dust-3.webp"
+  },
+  "snow": {
+   "size": [
+    2000,
+    2000
+   ],
+   "alpha": true,
+   "anchors": {},
+   "sources": [
+    {
+     "title": "procedurally painted (no photo)",
+     "author": "-",
+     "licence": "own work",
+     "url": ""
+    }
+   ],
+   "file": "snow.webp"
+  },
+  "yurt-in-open": {
+   "size": [
+    3600,
+    1984
+   ],
+   "alpha": true,
+   "anchors": {
+    "door": {
+     "x": 2505,
+     "y": 953,
+     "w": 206,
+     "h": 380
+    }
+   },
+   "sources": [
+    {
+     "title": "File:Jurte von innen.jpg",
+     "author": "HaSe",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jurte_von_innen.jpg"
+    }
+   ],
+   "file": "yurt-in-open.webp"
+  },
+  "feathers": {
+   "size": [
+    2816,
+    1379
+   ],
+   "alpha": true,
+   "anchors": {
+    "cut_end": [
+     20,
+     620
+    ],
+    "tip": [
+     2796,
+     275
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:H. albicilla wing.png",
+     "author": "Conty",
+     "licence": "CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:H._albicilla_wing.png"
+    }
+   ],
+   "file": "feathers.webp"
+  },
+  "yurt": {
+   "size": [
+    2000,
+    1349
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1000,
+     1339
+    ],
+    "door": {
+     "x": 1111,
+     "y": 544,
+     "w": 203,
+     "h": 786
+    }
+   },
+   "sources": [
+    {
+     "title": "File:Yurt at the Foot of the Cliffs, Aktobe Region, Kazakhstan.jpg",
+     "author": "Danatleg122",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Yurt_at_the_Foot_of_the_Cliffs,_Aktobe_Region,_Kazakhstan.jpg"
+    }
+   ],
+   "file": "yurt.webp"
+  },
+  "stones-row": {
+   "size": [
+    3200,
+    599
+   ],
+   "alpha": true,
+   "anchors": {
+    "ground": [
+     1600,
+     595
+    ]
+   },
+   "sources": [
+    {
+     "title": "File:Yurt at the Foot of the Cliffs, Aktobe Region, Kazakhstan.jpg",
+     "author": "Danatleg122",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Yurt_at_the_Foot_of_the_Cliffs,_Aktobe_Region,_Kazakhstan.jpg"
+    }
+   ],
+   "file": "stones-row.webp"
+  }
+ },
+ "door": {
+  "image": "yurt-in.webp",
+  "open_image": "yurt-in-open.webp",
+  "size": [
+   3600,
+   1984
+  ],
+  "door": {
+   "x": 2505,
+   "y": 953,
+   "w": 206,
+   "h": 380
+  },
+  "centre": [
+   2608,
+   1143
+  ]
+ }
+}

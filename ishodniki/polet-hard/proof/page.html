@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script src="/engine/journey.js"></script><script src="/proof/words.js"></script>
+<script>
+const q = new URLSearchParams(location.search), wide = q.get('fmt') === '16x9', SC = +q.get('scale') || 1, B = 60 / 148;
+const cv = document.getElementById('c'); cv.width = (wide ? 1920 : 1080) * SC; cv.height = (wide ? 1080 : 1920) * SC;
+const G = cv.getContext('2d', { alpha: false }), tmp = document.createElement('canvas'); tmp.width = cv.width; tmp.height = cv.height; const g2 = tmp.getContext('2d', { alpha: false });
+// shutter sub-frames: only where the camera or a flash moves fast
+const FAST = [[2.8, 4.9, 12], [7.5, 9.9, 10], [10.4, 14.4, 2], [14.4, 17.9, 10], [24.3, 27.6, 3], [32, 34, 24], [36, 38.5, 4], [38.5, 40.2, 14], [40.1, 42.3, 8], [42.3, 43.75, 30], [43.75, 44, 8], [44, 49, 10], [55.6, 57.6, 3], [60.4, 63.4, 4]];
+let WORDS = null;
+window.draw = (ctx, u) => { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, cv.width, cv.height); Journey.draw(ctx, cv.width, cv.height, u / Journey.beats, { word: WORDS }); };
+window.frame = (t, blur = true) => {
+  const u = t / B, n = !blur ? 1 : (FAST.find(f => u >= f[0] && u < f[1]) || [0, 0, 1])[2];
+  if (n === 1) draw(G, u); else for (let i = 0; i < n; i++) { draw(g2, u + (i / n) * .55 / 30 / B); G.globalAlpha = 1 / (i + 1); G.drawImage(tmp, 0, 0); G.globalAlpha = 1; }
+  return cv.toDataURL('image/jpeg', .94).split(',')[1];
+};
+window.ready = (async () => { const t0 = performance.now(); await Journey.load('/', { small: q.has('small') }); window.loadMs = performance.now() - t0; WORDS = await Words.load('/songs/hard.lrc', 22.731); return 25.97; })();
+</script>

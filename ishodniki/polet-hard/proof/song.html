@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script src="/engine/release/journey.js"></script><script src="/proof/words-song.js"></script><script src="/proof/cuts.js"></script>
+<script>
+const q = new URLSearchParams(location.search), wide = q.get('fmt') === '16x9', SC = +q.get('scale') || 1, name = q.get('song'), CUT = CUTS[name], TM = timing(CUT);
+const cv = document.getElementById('c'); cv.width = (wide ? 1920 : 1080) * SC; cv.height = (wide ? 1080 : 1920) * SC;
+const mk = () => { const c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; return [c, c.getContext('2d', { alpha: false })]; };
+const G = cv.getContext('2d', { alpha: false }), [tmp, g2] = mk(), [acc, ga] = mk();
+const W = cv.width, H = cv.height;
+// shutter sub-frames by place in the journey: only where the camera or a flash moves fast
+const FAST = [[2.8, 4.9, 12], [7.5, 9.9, 10], [10.4, 14.4, 2], [14.4, 17.9, 10], [24.3, 27.6, 3], [32, 34, 24], [36, 38.5, 4], [38.5, 40.2, 14], [40.1, 42.3, 8], [42.3, 43.75, 30], [43.75, 44, 8], [44, 49, 10], [55.6, 57.6, 3], [60.4, 63.4, 4]];
+let WORDS = null, now = 0;
+const draw = (ctx, u) => { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); Journey.draw(ctx, W, H, u / Journey.beats, { word: WORDS, manual: true }); };
+// the journey at time t, with its shutter, into acc
+async function shot(t, blur) {
+  const u = TM.u(t), n = !blur ? 1 : (FAST.find(f => u >= f[0] && u < f[1]) || [0, 0, 1])[2];
+  await Journey.prepare(u / Journey.beats); now = t;
+  if (n === 1) return draw(ga, u);
+  for (let i = 0; i < n; i++) { let v = TM.u(t + (i / n) * .55 / 30); if (Math.abs(v - u) > 2) v = u; draw(g2, v); ga.globalAlpha = 1 / (i + 1); ga.drawImage(tmp, 0, 0); ga.globalAlpha = 1; }
+}
+const lin = (stops, y0 = 0, y1 = H) => { const l = G.createLinearGradient(0, y0, 0, y1); stops.forEach(([p, c]) => l.addColorStop(p, c)); return l; };
+const wash = (mode, style, a = 1) => { G.save(); G.globalCompositeOperation = mode; G.globalAlpha = a; G.fillStyle = style; G.fillRect(0, 0, W, H); G.restore(); };
+// a flat cut-paper slab that crosses the frame; at k = .5 it covers everything
+function slab(k, colour) {
+  if (k <= 0 || k >= 1) return; const lean = H * .34, full = W + lean, x = -full - lean + (full + lean) * 2 * (k < .5 ? 2 * k * k : 1 - 2 * (1 - k) * (1 - k));
+  G.fillStyle = colour; G.beginPath(); G.moveTo(x + lean, 0); G.lineTo(x + full + lean + lean, 0); G.lineTo(x + full + lean, H); G.lineTo(x, H); G.fill();
+}
+const RED = '#e2301c', BLUE = '#1f4fd1', GOLD = '#ffb000';
+window.frame = async (t, blur = true) => {
+  await shot(t, blur);
+  G.filter = name === 'poster' ? 'saturate(1.28) contrast(1.08)' : 'none'; G.drawImage(acc, 0, 0); G.filter = 'none';
+  if (name === 'epic') {        // dusk: violet from above, the last warm light low down
+    wash('multiply', lin([[0, '#dcd4f4'], [.45, '#ffeee2'], [1, '#ffe6c4']]), .55);
+    wash('soft-light', lin([[0, '#2a1a70'], [.55, '#c2587a'], [1, '#ff8a2a']]), .55);
+    const r = G.createRadialGradient(W / 2, H * .56, Math.min(W, H) * .5, W / 2, H / 2, Math.hypot(W, H) * .62); r.addColorStop(0, 'rgba(20,8,40,0)'); r.addColorStop(1, 'rgba(20,8,40,.32)'); wash('source-over', r);
+  } else {
+    // one flat colour struck over the picture on the blows
+    for (const [x, colour] of [[45, RED], [46, BLUE], [48, RED], [55.4, BLUE], [25.6, GOLD]]) { const at = TM.tOf(x); if (at !== null && t >= at && t < at + .13) wash('multiply', colour, .85 * (1 - (t - at) / .13)); }
+    for (const [at, colour] of [...TM.joins.map(a => [a, RED])]) if (at !== null) slab((t - at) / .36 + .5, colour);
+  }
+  return cv.toDataURL('image/jpeg', .94).split(',')[1];
+};
+window.ready = (async () => { await Journey.load('/', { at: TM.u(0) / 64 }); WORDS = await Words.load(`/songs/${CUT.song}.lrc`, CUT.start, CUT.dur, () => now); return CUT.dur; })();
+</script>

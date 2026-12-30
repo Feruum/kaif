@@ -1,0 +1,15 @@
+from lib import *
+a=load(f'{J}/dl/camera_7.jpg',w=2350)
+g=np.full(a.shape[:2],cv2.GC_BGD,np.uint8)
+def P(p,v): cv2.fillPoly(g,[np.array(p,np.int32)],int(v))
+# probable subject, then certain hand/camera
+P([(470,1568),(520,1380),(520,1100),(640,830),(700,700),(720,550),(780,350),(900,200),(960,120),(1100,90),(1230,130),(1210,260),(1140,300),(1520,420),(1500,790),(1530,880),(1420,1000),(1430,1260),(1350,1300),(1330,1430),(1500,1510),(1500,1568)],cv2.GC_PR_FGD)
+P([(940,300),(1480,450),(1430,800),(1350,1000),(1300,1390),(900,1310),(730,1270),(800,900),(850,600)],cv2.GC_FGD)
+P([(800,640),(815,500),(860,380),(905,330),(895,420),(875,560),(850,690),(805,740)],cv2.GC_BGD)
+P([(600,1180),(720,900),(770,730),(800,760),(780,1000),(720,1250),(800,1350),(1000,1500),(1000,1560),(600,1560),(600,1380),(560,1150)],cv2.GC_FGD)
+s=.5; sm=cv2.resize((a*255).astype(np.uint8),None,fx=s,fy=s,interpolation=cv2.INTER_AREA)[...,::-1].copy()
+gs=cv2.resize(g,(sm.shape[1],sm.shape[0]),interpolation=cv2.INTER_NEAREST)
+cv2.grabCut(sm,gs,None,np.zeros((1,65)),np.zeros((1,65)),6,cv2.GC_INIT_WITH_MASK)
+m=cv2.resize(((gs==1)|(gs==3)).astype(np.float32),(a.shape[1],a.shape[0]))
+Image.fromarray((((a*m[...,None])+(1-m[...,None])*np.array([1,0,1]))*255).astype(np.uint8)).resize((1175,784)).save(f'{J}/work/cam0.jpg')
+cv2.imwrite(f'{J}/work/cam_gc.png',(m*255).astype(np.uint8))
