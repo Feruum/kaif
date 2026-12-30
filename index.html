@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Көк Ту. Казахстан под крылом беркута</title>
+<meta name="description" content="Один непрерывный полёт по Казахстану: беркут, домбра, сайгаки, Золотой человек, снежный барс и наскальное солнце.">
+<meta name="theme-color" content="#140a0e">
+<meta property="og:title" content="Көк Ту. Казахстан под крылом беркута">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="icon" href="assets/fig/sun.webp" type="image/webp">
+<link rel="preload" href="assets/fonts/KokTuMin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+// the flight is an addition: without JS, canvas or motion the page stays a page with pictures
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && window.createImageBitmap && document.createElement('canvas').getContext('2d')) document.documentElement.classList.add('fly');
+</script>
+</head>
+<body>
+<a class="skip" href="#about" data-kk="Қалай жасалғанына өту">Перейти к тому, как это сделано</a>
+<header class="top">
+  <a class="mark" href="#kok" data-kk-label="Көк Ту, басына" aria-label="Көк Ту, в начало">Көк Ту</a>
+  <button id="lang" type="button" lang="kk" aria-label="Қазақ тіліне ауысу" hidden>Қаз</button>
+</header>
+<div class="stage" aria-hidden="true">
+  <picture class="poster"><source media="(max-aspect-ratio: 1/1)" data-srcset="assets/poster-t.webp"><img data-src="assets/poster-w.webp" alt=""></picture>
+  <canvas></canvas>
+  <div class="shade"></div>
+  <div class="wait"></div>
+</div>
+<nav class="rail" aria-label="Сцены" data-kk-label="Көріністер" hidden><ol></ol></nav>
+<main>
+  <div class="flight">
+    <section class="sc" id="kok">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/kok-t.webp" width="720" height="1080"><img src="assets/stills/kok-w.webp" width="1280" height="720" alt="Войлочный ковёр с орнаментом и красные тюльпаны" data-kk-alt="Оюлы киіз кілем мен қызыл қызғалдақтар" decoding="async"></picture>
+      <h1 lang="kk">Көк Ту <span class="tr">Голубой флаг</span></h1>
+      <p class="txt l" data-in="-1" data-out="2.5" data-kk="«Көк ту» атауы Қазақстан туынан алынған. Төмен қарай жылжытыңыз.">«Көк ту» по-казахски значит «голубой флаг». Листайте вниз.</p>
+    </section>
+    <section class="sc" id="burkit">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/burkit-t.webp" width="720" height="1080"><img src="assets/stills/burkit-w.webp" width="1280" height="720" alt="Беркут парит в небе рядом с солнцем" data-kk-alt="Аспанда күннің қасында қалықтаған бүркіт" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Бүркіт <span class="tr">Беркут</span></h2>
+      <p class="txt l" data-in="5" data-out="7.8" data-shade=".25" data-kk="Туда аспан, 32 шұғылалы күн және қыран бар.">На флаге небо, солнце с 32 лучами и беркут.</p>
+    </section>
+    <section class="sc" id="dombyra">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/dombyra-t.webp" width="720" height="1080"><img src="assets/stills/dombyra-w.webp" width="1280" height="720" alt="Музыкант играет на домбре в юрте" data-kk-alt="Киіз үйде домбыра тартып отырған күйші" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Домбыра <span class="tr">Домбра</span></h2>
+      <p class="txt r" data-in="10.6" data-out="13.8" data-kk="Қуғынды да, жоқтауды да, түйенің жүрісін де екі ішек айтып береді. Күйшіні Наурызда киіз үйде түсірген.">Две струны умеют рассказать погоню, плач и шаг верблюда. Музыканта сняли в юрте на Наурыз.</p>
+    </section>
+    <section class="sc" id="saukele">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/saukele-t.webp" width="720" height="1080"><img src="assets/stills/saukele-w.webp" width="1280" height="720" alt="Женщина в высоком нарядном головном уборе среди тюльпанов в степи" data-kk-alt="Даладағы қызғалдақтар арасында биік сәукеле киген әйел" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Сәукеле <span class="tr">Убор невесты</span></h2>
+      <p class="txt l" data-in="19.4" data-out="22" data-kk="Сәукелені зергерге тойдан бір жылдай бұрын тапсыратын.">Сәукеле заказывали ювелиру примерно за год до свадьбы.</p>
+    </section>
+    <section class="sc" id="qyz-quu">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/qyz-quu-t.webp" width="720" height="1080"><img src="assets/stills/qyz-quu-w.webp" width="1280" height="720" alt="Степь в тюльпанах, всадники на фоне гор" data-kk-alt="Қызғалдақты дала, тау алдындағы салт аттылар" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Қыз қуу <span class="tr">Догони меня</span></h2>
+      <p class="txt l" data-in="23.1" data-out="25.1" data-kk="Жігіт қызды қуады. Мәреге дейін жетсе, сүйеді. Жете алмаса, қайтар жолда қыз оны қамшымен қуады.">Парень скачет за девушкой. Догонит до финиша, получит поцелуй. Не догонит, и обратно она гонит его плетью.</p>
+    </section>
+    <section class="sc" id="akboken">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/akboken-t.webp" width="720" height="1080"><img src="assets/stills/akboken-w.webp" width="1280" height="720" alt="Сайгаки идут по степи" data-kk-alt="Далада келе жатқан ақбөкендер" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Ақбөкен <span class="tr">Сайгак</span></h2>
+      <p class="txt l" data-in="27.2" data-out="31.6" data-kk="2003 жылы шамамен 21 мың ғана қалған еді. 2026 жылдың көктемінде әуеден 4,6 миллионнан астамы саналды.">В 2003 году сайгаков оставалось около 21 тысячи. Весной 2026‑го с самолётов насчитали больше 4,6 миллиона.</p>
+    </section>
+    <section class="sc" id="burkitshi">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/burkitshi-t.webp" width="720" height="1080"><img src="assets/stills/burkitshi-w.webp" width="1280" height="720" alt="Всадник в меховой шапке верхом на серой лошади, на его руке сидит беркут" data-kk-alt="Сұр атқа мінген тымақты аңшы, қолында бүркіт отыр" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Бүркітші <span class="tr">Беркутчи</span></h2>
+      <p class="txt l" data-in="33.8" data-out="37.4" data-kk="Бүркіт қолда отырып, түлкіні иесінен бұрын көреді. Бірнеше қыстан кейін тауға қайта жібереді.">Беркут сидит на руке всадника и видит лису раньше него. Через несколько зим птицу отпускают обратно в горы.</p>
+    </section>
+    <section class="sc" id="altyn-adam">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/altyn-adam-t.webp" width="720" height="1080"><img src="assets/stills/altyn-adam-w.webp" width="1280" height="720" alt="Золотой человек и казахский батыр бьются на клинках" data-kk-alt="Алтын адам мен қазақ батыры қылыштасып жатыр" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Алтын адам <span class="tr">Золотой человек</span></h2>
+      <p class="txt l" data-in="42" data-out="45.1" data-kk="Алматы маңындағы Есік қорғанынан табылған сақ жауынгері. 1969–1970 жылдары табылды, қасында төрт мыңнан астам алтын әшекей болған.">Сакского воина нашли в кургане Иссык под Алматы в 1969–1970 годах, а с ним больше четырёх тысяч золотых украшений.</p>
+      <p class="txt l" data-in="45.6" data-out="48.4" data-kk="Бұл жекпе-жек ойдан шығарылған. Қимылдар спортшы семсерлесушілерден алынған, киімдер үстінен салынған.">Этот поединок придуман. Движения взяты из боя спортсменов-фехтовальщиков, костюмы нарисованы.</p>
+    </section>
+    <section class="sc" id="ilbis">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/ilbis-t.webp" width="720" height="1080"><img src="assets/stills/ilbis-w.webp" width="1280" height="720" alt="Снежный барс бежит по горному озеру" data-kk-alt="Таудағы көл үстімен жүгірген ілбіс" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Ілбіс <span class="tr">Снежный барс</span></h2>
+      <p class="txt l" data-in="50.8" data-out="54.6" data-kk="Қазақстан тауларында қазір 190-ға жуық барыс бар, бірақ біреуін кездестірудің өзі екіталай.">В горах Казахстана сейчас около 190 барсов. Встретить хотя бы одного почти невозможно.</p>
+    </section>
+    <section class="sc" id="tanbaly">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/tanbaly-t.webp" width="720" height="1080"><img src="assets/stills/tanbaly-w.webp" width="1280" height="720" alt="Наскальный рисунок: человек с солнцем вместо головы, вокруг танцоры, лучники и козлы" data-kk-alt="Жартастағы сурет: басы күнге ұқсас адам, айналасында бишілер, садақшылар мен таутекелер" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Таңбалы <span class="tr">Солнцеголовый</span></h2>
+      <p class="txt l" data-in="58.6" data-out="61" data-kk="Үш мың жылдан астам бұрын Таңбалы шатқалында жартасқа басы күнге ұқсас адамды қашап салған.">Больше трёх тысяч лет назад в ущелье Тамгалы выбили на скалах человека с солнцем вместо головы.</p>
+    </section>
+    <section class="sc" id="sony">
+      <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="assets/stills/sony-t.webp" width="720" height="1080"><img src="assets/stills/sony-w.webp" width="1280" height="720" alt="Беркут и солнце в небе" data-kk-alt="Аспандағы бүркіт пен күн" loading="lazy" decoding="async"></picture>
+      <h2 lang="kk">Аспан <span class="tr">Небо</span></h2>
+      <p class="txt l" data-in="62.6" data-out="99" data-shade=".2" data-kk="Әрі қарай: қалай жасалды және кім түсірді.">Дальше: как это сделано и кто снимал.</p>
+    </section>
+  </div>
+  <div class="after" id="about">
+    <h2 data-kk="Қалай жасалды">Как это сделано</h2>
+    
+    <p data-kk="Ақбөкен мен күйшіні бейнежазбадан кадр сайын бояумен қайта салдық. Бүркіт пен аттардың қозғалысын фотосуреттен құрдық, суретте кесілген аяқтарды өзіміз салдық.">Сайгака и домбриста мы перерисовали мазками с видео, кадр за кадром. Беркуту и лошадям движение задали по фотографиям; обрезанные на снимках ноги лошадей дорисовали.</p>
+    <p data-kk="Алтын адам қазақ батырымен қылыштасады. Бейнежазбада спортшы семсерлесушілер түсірілген, ал киім, бет пен қару олардың үстінен салынды. Жекпе-жек ойдан шығарылған, бұл тарихи оқиға емес.">Золотой человек бьётся с казахским батыром. На исходном видео спортсмены-фехтовальщики, а костюмы, лица и оружие нарисованы поверх них. Поединок придуман, это не историческое событие.</p>
+    <p data-kk="Күнбасты адам, бишілер мен аңшылық Таңбалы петроглифтерінің фотосуреттерінен қиып алынған. Ілбістің жүгірісі гепардтың баяулатылған түсірілімінен алынып, қайта салынды, ырылы фотосуреттен жасалды. Бүркітші қазақтар тұратын Моңғол Алтайында түсірілген. Пейзаждар фотосуреттерден құралған, шаң мен қарды бағдарлама салған.">Солнцеголовый, танцоры и охота вырезаны из фотографий петроглифов Тамгалы. Бег барса взят с замедленной съёмки гепарда и перерисован, рык сделан из фотографии. Беркутчи сняли в монгольском Алтае, где живут казахи. Пейзажи собраны из фотографий, пыль и снег нарисованы программой.</p>
+    <h2 id="credits" data-kk="Түсірілім авторлары">Авторы съёмки</h2>
+    <ul>
+      <li><b data-kk="Бүркіт">Беркут</b> <a href="https://commons.wikimedia.org/wiki/File:AguilaReal1.jpg">Juan Lacruz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Бүркітші">Беркутчи</b> <a href="https://commons.wikimedia.org/wiki/File:Kazakh_Eagle_Hunter.JPG">Altaihunters</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><b data-kk="Ақбөкен">Сайгак</b> <a href="https://commons.wikimedia.org/wiki/File:Die_R%C3%BCsselnasen_der_Saiga-Antilopen.webm">ZDF, Terra X</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><b data-kk="Шабандоз">Джигит</b> <a href="https://commons.wikimedia.org/wiki/File:Equestrian_heritage,_Kazakhstan.JPEG">Jeremy T. Lock</a>, <span data-kk="қоғамдық игілік">общественное достояние</span></li>
+      <li><b data-kk="Қыз қуу">Қыз қуу</b> <a href="https://commons.wikimedia.org/wiki/File:Catchthegirl.JPG">Jeremy T. Lock</a>, <span data-kk="қоғамдық игілік">общественное достояние</span></li>
+      <li><b data-kk="Сәукеле">Сәукеле</b> <a href="https://commons.wikimedia.org/wiki/File:ISS-34_Women_in_ceremonial_Kazakh_dress.jpg">Bill Ingalls, NASA</a>, <span data-kk="қоғамдық игілік">общественное достояние</span></li>
+      <li><b data-kk="Домбыра">Домбра</b> <a href="https://commons.wikimedia.org/wiki/File:Singing_in_the_Yurt_at_Nowruz_Flickr.webm">Ken and Nyetta</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><b data-kk="Алтын адам">Золотой человек</b> <a href="https://commons.wikimedia.org/wiki/File:Golden_Man,_Almaty_Central_State_Museum_of_Kazakhstan.jpg">Nurken</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Қылыштасу">Бой на клинках</b> <a href="https://www.pexels.com/video/people-practicing-fencing-6832366/">cottonbro studio, «People Practicing Fencing»</a>, <a href="https://www.pexels.com/license/">Pexels License</a></li>
+      <li><b data-kk="Батырдың киімі">Костюм батыра</b> <a href="https://primeminister.kz/ru/news/nasledie-i-sovremennost-pravitelstvo-rk-ukreplyaet-pozitsii-kazakhstana-v-mirovoy-kulture-i-turizme-30395">primeminister.kz</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><b data-kk="Күнбасты адам және жартас">Солнцеголовый и скала</b> <a href="https://commons.wikimedia.org/wiki/File:Tamgaly_Petroglyphs_Human_Figures_Kazakhstan.jpg">Tokatosha</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Жартастағы бишілер">Танцоры на скале</b> <a href="https://commons.wikimedia.org/wiki/File:Tamgaly_Dancers.JPG">Kiwiodysee</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><b data-kk="Жартастағы аң аулау">Охота на скале</b> <a href="https://commons.wikimedia.org/wiki/File:Horned_animals_with_human_hunters_in_late_bronze_age_petroglyph_at_Tangaly,_Kazakhstan.jpg">Ken and Nyetta</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><b data-kk="Қар барысы">Снежный барс</b> <a href="https://commons.wikimedia.org/wiki/File:Schneeleopard_(Zoo_Dresden)_(7).webm">Fiver, der Hellseher</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Ілбістің жүгірісі">Бег барса</b> <a href="https://commons.wikimedia.org/wiki/File:Cheetahs_on_the_Edge_(Director%27s_Cut).webm">Gregory Wilson, National Geographic</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><b data-kk="Жүгірген ілбістің басы">Голова бегущего барса</b> <a href="https://commons.wikimedia.org/wiki/File:Snow_leopard_running.jpg">Mark Dumont</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><b data-kk="Ілбістің ырылы">Рык барса</b> <a href="https://commons.wikimedia.org/wiki/File:Snow_Leopard_Closeup_Yawn_(18027470998).jpg">Eric Kilby</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      <li><b data-kk="Қызғалдақтар">Тюльпаны</b> <a href="https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%A7%D1%83%D1%80%D1%8E%D0%BA_%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0_3.jpg">Viktor Yepishin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%B0_Tulipa_gesneriana_(T._shrenkii,_T.suaveolens)_%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9.jpg">GalinaGouz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D0%BA%D0%B8%D0%B5_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B.jpg">Александра Зайцева</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Tulipa_kaufmanniana_%27Giuseppe_Verdi%27_2015_02.jpg">Retired electrician</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>; <a href="https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BD%D1%83%D0%B7%D0%BB%D0%B0%D0%B2,_%D0%B4%D0%B8%D0%BA%D0%B8%D0%B9_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD.JPG">Olgacrimea</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><b data-kk="Киіз">Войлок</b> <a href="https://commons.wikimedia.org/wiki/File:20240404_152902_Syrmaq_Astana-KazNatMus_301dpi.jpg">Zenwort</a>, <span data-kk="қоғамдық игілік">общественное достояние</span>; <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%B7%D0%B4%D0%B5%D0%BC%D0%B5,_%D1%82%D1%83%D0%BA%D0%B0%D0%B1%D0%B0,_%D0%B6%D0%B8%D0%B1%D0%B5%D0%BA,_%D0%B6%D2%AF%D0%BD_%D0%B6%D0%B8%D0%BF.jpg">автор не указан (Кездеме, тукаба, жибек, жүн жип)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><b data-kk="Шаңырақ">Шанырак</b> <a href="https://commons.wikimedia.org/wiki/File:Mongolian_Shanyrak,_Altai,_Russia.jpg">Alexandr frolov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Бұлттар">Облака</b> <a href="https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_(4).jpg">Lance Vanlewen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_with_Sun_Shining.jpg">Lance Vanlewen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_(2).jpg">Lance Vanlewen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky.jpg">Lance Vanlewen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Киіз үйдің іші">Юрта</b> <a href="https://commons.wikimedia.org/wiki/File:Jurte_von_innen.jpg">HaSe</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Таулар мен дала">Горы и степь</b> <a href="https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D0%BA_%D0%A2%D0%B0%D0%BB%D0%B3%D0%B0%D1%80.JPG">Kalabaha1969</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD,_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B_(4).jpg">ElenaLitera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D1%8B_%D0%90%D0%BB%D1%82%D1%8B%D0%BD-%D0%AD%D0%BC%D0%B5%D0%BB%D1%8C.jpg">Arba Travel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Селеу">Ковыль</b> <a href="https://commons.wikimedia.org/wiki/File:Stipa_capillata_sl17.jpg">Stefan.lefnaer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Stipa_capillata_sl15.jpg">Stefan.lefnaer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+      <li><b data-kk="Тастар">Камни</b> <a href="https://commons.wikimedia.org/wiki/File:Yurt_at_the_Foot_of_the_Cliffs,_Aktobe_Region,_Kazakhstan.jpg">Danatleg122</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><b data-kk="Қанат">Крыло</b> <a href="https://commons.wikimedia.org/wiki/File:H._albicilla_wing.png">Conty</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li><b data-kk="Қайыңды көлі">Озеро Каинды</b> <a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D0%B0%D0%B8%D0%BD%D0%B4%D1%8B,_2023-05-07_02.jpg">Bok</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+    </ul>
+    <p data-kk="Барлық суреттер мен бейнежазбалар өзгертілген: қиылған, боялған, қозғалтылған. CC BY-SA суреттері негізіндегі жұмыстар сол лицензия шартымен таратылады. Қаріптер: Kok Tu Min (өзіміздікі), Inter (SIL OFL 1.1).">Все снимки и видео изменены: вырезаны, перерисованы, анимированы. Работы по снимкам CC BY-SA распространяются на условиях той же лицензии. Шрифты: Kok Tu Min (свой), Inter (SIL OFL 1.1).</p>
+  </div>
+</main>
+<script src="journey.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>

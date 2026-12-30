@@ -1,0 +1,103 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000">
+<script>
+'use strict';
+const q = new URLSearchParams(location.search), wide = q.get('fmt') === '16x9', SC = +q.get('scale') || 1;
+// everything is laid out in frame units: 1920x1080 or 1080x1920
+const W = wide ? 1920 : 1080, H = wide ? 1080 : 1920, P = (w, t) => wide ? w : t;
+const mk = () => { const c = document.createElement('canvas'); c.width = W * SC; c.height = H * SC; const g = c.getContext('2d', { alpha: false }); g.imageSmoothingQuality = 'high'; return [c, g]; };
+let [cv, g] = mk(); const [acc, ga] = mk();
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, k) => a + (b - a) * k, seg = (t, a, b) => clamp((t - a) / (b - a));
+const io = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, out = k => 1 - Math.pow(1 - k, 3), inn = k => k * k * k, smooth = k => k * k * (3 - 2 * k);
+const rnd = i => { const v = Math.sin(i * 127.1 + 3.7) * 43758.5453; return v - Math.floor(v); };
+const IMG = {};
+async function pics(list) { await Promise.all(list.map(async n => { const i = new Image(); i.src = `/p/a/${n}.webp`; await i.decode(); IMG[n] = await createImageBitmap(i); })); }
+// picture n with its anchor (ax, ay in 0..1) on x, y; w = width in frame units
+function pic(n, x, y, w, { ax = .5, ay = .5, r = 0, a = 1, fx = 1, h } = {}) { const i = IMG[n]; if (!i || a <= 0) return; h = h || w * i.height / i.width; g.save(); g.globalAlpha *= a; g.translate(x, y); if (r) g.rotate(r); g.scale(fx, 1); g.drawImage(i, -w * ax, -h * ay, w, h); g.restore(); }
+// covers the frame; z zoom, dx dy shift in frame units
+function cover(n, z = 1, dx = 0, dy = 0, fx = .5, fy = .5, r = 0) { const i = IMG[n], s = Math.max(W / i.width, H / i.height) * z; g.save(); g.translate(W / 2 + dx, H / 2 + dy); if (r) g.rotate(r); const w = i.width * s, h = i.height * s; g.drawImage(i, -W / 2 - (w - W) * fx, -H / 2 - (h - H) * fy, w, h); g.restore(); }
+const flat = c => { g.fillStyle = c; g.fillRect(-W, -H, W * 3, H * 3); };
+const at = (x, y, z, r, fn) => { g.save(); g.translate(x, y); g.scale(z, z); if (r) g.rotate(r); fn(); g.restore(); };
+// ---- words
+let ALL = [], now = 0;
+function parse(text, start, dur) {
+  const o = [];
+  for (const row of text.split('\n')) {
+    const m = [...row.matchAll(/<(\d+):([\d.]+)>([^<]*)/g)].map(m => ({ t: +m[1] * 60 + +m[2] - start, w: m[3].trim().replace(/[,.!?]+$/, '').toUpperCase() })), ws = m.filter(x => x.w); if (!ws.length) continue;
+    const end = m[m.length - 1].t; if (ws.length > 1 && ws[0].t === ws[ws.length - 1].t) ws.forEach((x, i) => x.t = ws[0].t + i * (end - ws[0].t) / ws.length);
+    ws.forEach((x, i) => x.e = i + 1 < ws.length ? ws[i + 1].t : end); o.push(...ws);
+  }
+  const r = o.filter(x => x.t > -.4 && x.t < dur - .2).map(x => ({ ...x, t: Math.max(0, x.t) }));
+  r.forEach((x, i) => { x.i = i; x.end = Math.min(r[i + 1] ? r[i + 1].t : dur, x.t + 2.2); }); return r;
+}
+const FONT = '"Kok Tu Min"', word = (T = now) => { let r = null; for (const x of ALL) if (x.t <= T + .05) r = x; return r && T < r.end ? r : null; };
+const capW = (s, size) => { g.font = `${size}px ${FONT}`; g.letterSpacing = size * .02 + 'px'; return g.measureText(s).width; };
+// one word, centred on x with its baseline on y, as large as w and h allow
+function text(s, x, y, w, h, col, { sh = 0, shc = 'rgba(0,0,0,.6)', k = 1, r = 0, align = .5 } = {}) {
+  const size = Math.min(w / (capW(s, 100) / 100), h / .7), ww = capW(s, size); g.save(); g.translate(x, y); if (r) g.rotate(r); g.translate(-ww * align, 0);
+  if (k < 1) { g.beginPath(); g.rect(-size, -size * 1.3, size + (ww + size * .1) * k, size * 1.8); g.clip(); }
+  g.font = `${size}px ${FONT}`; g.letterSpacing = size * .02 + 'px'; g.fillStyle = col; if (sh) { g.shadowColor = shc; g.shadowBlur = sh * SC; g.shadowOffsetY = sh * .2 * SC; } g.fillText(s, 0, 0); g.restore(); return { size, ww, cap: size * .7 };
+}
+const sung = (x, y, w, h, col, o = {}) => { const s = word(); if (s) text(s.w, x, y, w, h, col, { k: out(seg(now, s.t - .05, s.t + .16)), ...o }); };
+// ---- print pass
+const gc = document.createElement('canvas'); gc.width = W * SC; gc.height = H * SC; const gl = gc.getContext('webgl', { preserveDrawingBuffer: true, antialias: false });
+let prog, U = {};
+function shader(fs) {
+  const c = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(x)); return x; };
+  prog = gl.createProgram(); gl.attachShader(prog, c(gl.VERTEX_SHADER, 'attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0,1);}')); gl.attachShader(prog, c(gl.FRAGMENT_SHADER, 'precision highp float;varying vec2 v;uniform sampler2D s;uniform vec2 R;uniform float T;uniform float K;' + fs)); gl.linkProgram(prog); gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const l = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
+  gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
+  for (const n of ['R', 'T', 'K']) U[n] = gl.getUniformLocation(prog, n); gl.viewport(0, 0, gc.width, gc.height);
+}
+function print(t, k = 0) { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, acc); gl.uniform2f(U.R, W, H); gl.uniform1f(U.T, t); gl.uniform1f(U.K, k); gl.drawArrays(gl.TRIANGLES, 0, 3); }
+// ---- the last pass over the whole frame: paper, ink, grain. It is what makes cut-outs from many sources look like one picture
+const PRINTS = {
+  clean: `
+  float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+  void main(){ vec2 p=v*R,q=v-.5; vec3 c=texture2D(s,v).rgb; c=mix(c,smoothstep(-.02,1.02,c),.5); c*=1.-.34*smoothstep(.2,.62,dot(q,q)*1.6); c+=(h(floor(p*.8)+T)-.5)*.035; gl_FragColor=vec4(c,1.); }`,
+  dusk: `
+  float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+  float dots(vec2 p,float a,float s){float c=cos(a),d=sin(a);p=mat2(c,-d,d,c)*p/s;return (cos(p.x*6.2832)+cos(p.y*6.2832))*.25+.5;}
+  void main(){
+    vec2 p=v*R; vec2 o=vec2(1.6,-1.)/R;
+    vec3 c=vec3(texture2D(s,v+o).r,texture2D(s,v).g,texture2D(s,v-o).b);
+    float l=dot(c,vec3(.3,.59,.11));
+    vec3 A=vec3(.085,.075,.25),B=vec3(.76,.25,.35),C=vec3(1.,.66,.36),D=vec3(1.,.955,.85);
+    vec3 m=l<.38?mix(A,B,smoothstep(.0,.38,l)):l<.68?mix(B,C,(l-.38)/.30):mix(C,D,smoothstep(.68,1.,l));
+    c=mix(c,m,.46);
+    float d=dots(p,.62,6.5); float mid=smoothstep(.06,.3,l)*(1.-smoothstep(.62,.95,l));
+    c*=1.-.24*mid*smoothstep(.45,.62,d-(l-.45)*.45);
+    float g=n(p*.9+T*7.)*.6+n(p*.35)*.4; c+=(g-.5)*.075; c=mix(c,c*vec3(1.02,1.,.95),.6);
+    gl_FragColor=vec4(c,1.);
+  }`,
+  poster: `
+  float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+  float dots(vec2 p,float a,float s){float c=cos(a),d=sin(a);p=mat2(c,-d,d,c)*p/s;return (cos(p.x*6.2832)+cos(p.y*6.2832))*.25+.5;}
+  void main(){
+    vec2 p=v*R; vec2 o=vec2(2.4+K*9.,1.2)/R;
+    vec3 c=vec3(texture2D(s,v+o).r,texture2D(s,v).g,texture2D(s,v-o).b);
+    float l=dot(c,vec3(.3,.59,.11)); c=clamp(mix(vec3(l),c,1.3),0.,1.); c=smoothstep(-.02,.98,c);
+    float d=dots(p,.4,9.); float ink=smoothstep(.0,.06,(.33-l)*1.35-(1.-d)*.62);
+    c=mix(c,vec3(.10,.05,.15),ink*.85);
+    c+=(h(floor(p*.7)+T)-.5)*.05; c=mix(c,c*vec3(1.,.985,.95),.8);
+    gl_FragColor=vec4(c,1.);
+  }`,
+};
+// ---- frames
+const Film = { lag: 0, fast: () => 1, kick: () => 0 };
+const paint = t => { now = t; g.setTransform(SC, 0, 0, SC, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none'; Film.draw(t); };
+window.frame = async (t, blur = true) => {
+  const n = blur ? Film.fast(t) : 1;
+  for (let i = 0; i < n; i++) { Film.lag = i / n * .5 / 30; paint(t + Film.lag); ga.globalAlpha = 1 / (i + 1); ga.drawImage(cv, 0, 0); } ga.globalAlpha = 1;
+  print(Math.floor(t * 12), Film.kick(t)); return gc.toDataURL('image/jpeg', .95).split(',')[1];
+};
+</script><script src="/e/transitions.js"></script><script src="/p/scene.js"></script>
+<script>
+window.ready = (async () => {
+  const f = new FontFace('Kok Tu Min', `url(${Film.font ? '/p/' + Film.font : '/e/KokTuMin.ttf'})`); await f.load(); document.fonts.add(f); await pics(Film.pics || []);
+  // print: a name from PRINTS or your own GLSL body
+  shader(PRINTS[Film.print || 'clean'] || Film.print);
+  // words: [[from, to, 'WORD'], ...] in the scene, or a timed .lrc beside it (Film.lrc) cut at Film.start
+  ALL = Film.words ? Film.words.map(([t, end, w], i) => ({ t, end, e: end, w, i })) : Film.lrc ? parse(await (await fetch('/p/' + Film.lrc)).text(), Film.start || 0, Film.dur) : [];
+  return Film.dur; })();
+</script>

@@ -1,0 +1,24 @@
+@font-face{font-family:"Kok Tu Min";src:url(KokTuMin.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(i-ce.woff2) format("woff2");font-weight:100 900;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap}
+@font-face{font-family:Inter;src:url(i-c.woff2) format("woff2");font-weight:100 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Inter;src:url(i-l.woff2) format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122;font-display:swap}
+
+*{box-sizing:border-box}html{background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}body{margin:0}
+a{color:inherit;text-underline-offset:.2em}a:hover{color:var(--acc)}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:fixed;left:-999px;z-index:9;background:var(--bg);padding:12px}.skip:focus{left:12px;top:12px}
+.top{position:fixed;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:max(14px,env(safe-area-inset-top)) 28px 0;pointer-events:none}.top>*{pointer-events:auto}
+.top .mark{font:400 24px/1.2 "Kok Tu Min",sans-serif;text-transform:uppercase;text-decoration:none;min-height:44px;display:flex;align-items:center}.top button{min-width:44px;min-height:44px;border:0;background:none;color:inherit;font:600 16px/1 Inter,sans-serif;cursor:pointer}.top button:hover{color:var(--acc)}
+.txt h1,.txt h2{font:400 clamp(44px,9vw,120px)/1 "Kok Tu Min",sans-serif;text-transform:uppercase;margin:0 0 .3em}.txt h1 span,.txt h2 span{display:block;font:500 20px/1.4 Inter,sans-serif;text-transform:none;margin-top:.5em}.txt p{margin:0;max-width:32em}
+.stage,.rail{display:none}.txt{padding:12vh 28px}.still{display:block;width:100%;height:auto}
+.fly .still{display:none}.fly .flight{position:relative;height:1400vh}
+.fly .stage{display:block;position:fixed;inset:0;height:100vh;height:100lvh;overflow:hidden;background:var(--bg) url(share.jpg) center/cover}
+.pic{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}.pic.on{opacity:1}
+.fly .txt{position:fixed;z-index:3;left:28px;bottom:max(34px,env(safe-area-inset-bottom));padding:0;width:min(460px,calc(100vw - 84px));opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .3s,visibility 0s .3s;font-size:20px;line-height:1.45;font-weight:500}
+.fly .txt.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s}.fly .txt h1,.fly .txt h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.fly .rail{display:flex;flex-direction:column;position:fixed;z-index:4;right:0;top:50%;transform:translateY(-50%)}.rail button{width:44px;height:30px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:flex-end}.rail button::after{content:"";width:14px;height:4px;margin-right:10px;background:var(--ink);box-shadow:0 0 0 1px rgba(20,8,30,.55);transition:width .25s,background .25s}.rail button:hover::after{width:24px}.rail button.on::after{width:28px;background:var(--acc)}
+.about{position:relative;z-index:6;background:var(--bg);padding:min(16vh,140px) 28px 60px}.about>div{max-width:760px;margin:0 auto}.about h2{font:400 clamp(34px,5vw,56px)/1.1 "Kok Tu Min",sans-serif;text-transform:uppercase;margin:0 0 .5em}.about h2:not(:first-child){margin-top:1.3em}.about ul{list-style:none;padding:0;margin:0;font-size:16px}.about li{padding:9px 0}.about li b{font-weight:600;margin-right:.5em}.about .small{font-size:15px;opacity:.85}
+.more{display:flex;flex-wrap:wrap;gap:12px 28px}.more a{font:400 clamp(30px,5vw,52px)/1.2 "Kok Tu Min",sans-serif;text-transform:uppercase;text-decoration-thickness:3px;padding:6px 0}
+@media(max-width:700px){.top{padding-left:18px;padding-right:14px}.fly .txt{left:18px;font-size:17px;width:calc(100vw - 72px)}.about{padding-left:18px;padding-right:18px}}
+@media(max-height:480px){.fly .txt{font-size:15px;bottom:14px}.rail button{height:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{--bg:#1a1442;--ink:#fff4dc;--acc:#ffb35c}.txt p{text-shadow:0 1px 3px rgba(30,8,40,.9),0 0 22px rgba(30,8,40,.85)}.fly .stage::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(26,12,50,.62));pointer-events:none}

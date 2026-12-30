@@ -1,0 +1,8 @@
+.env*
+.vercel
+node_modules/
+__pycache__/
+# больше 100 МБ, GitHub не принимает; лёгкая версия лежит рядом (-light)
+edits/abu-dhabi-plaza-qonaqta-9x16.mp4
+# старая упаковка скилла, свежая версия в skill/scene-flight
+edits/proba/scene-flight.skill

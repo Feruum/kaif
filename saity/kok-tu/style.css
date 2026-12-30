@@ -1,0 +1,82 @@
+@font-face{font-family:'Kok Tu Min';src:url(assets/fonts/KokTuMin.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Inter;src:url(assets/font/inter-cyrillic-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:Inter;src:url(assets/font/inter-cyrillic-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Inter;src:url(assets/font/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+:root{--ink:#fff6e4;--night:#140a0e;--soft:0 1px 2px rgba(10,3,8,.75),0 2px 18px rgba(10,3,8,.6)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night);color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font:400 1.0625rem/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,.mark{font-family:'Kok Tu Min',Inter,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05}
+:focus-visible{outline:2px solid #ffd65a;outline-offset:3px}
+.skip{position:fixed;left:8px;top:-99px;z-index:9;background:var(--night);padding:12px 16px}
+.skip:focus{top:8px}
+
+.top{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left));pointer-events:none}
+.top>*{pointer-events:auto;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;text-shadow:var(--soft)}
+.mark{font-size:1.5rem;text-decoration:none;white-space:nowrap}
+#lang{background:none;border:0;color:inherit;font:600 1rem Inter,sans-serif;cursor:pointer;margin-left:auto}
+#lang[hidden]{display:none}
+
+.fly .top{position:fixed}
+.top.solid{background:var(--night);padding-bottom:6px}
+
+/* the plain page: a strong still and its text for every scene */
+.stage{display:none}
+.sc{position:relative;padding-bottom:3rem}
+.sc .still img{width:100%;height:min(82vh,56.25vw);object-fit:cover}
+.sc h1,.sc h2{font-size:clamp(2.8rem,10vw,8rem);padding:1.2rem 5vw .4rem;overflow-wrap:anywhere}
+.tr{display:block;font:500 1.0625rem/1.4 Inter,sans-serif;letter-spacing:0;opacity:.75;padding-top:.4rem}
+.sc .txt{padding:.5rem 5vw 0;max-width:40rem}
+@media (max-aspect-ratio:1/1){.sc .still img{height:auto;aspect-ratio:2/3}}
+
+.after{position:relative;z-index:2;background:var(--night);padding:5rem max(5vw,20px) calc(5rem + env(safe-area-inset-bottom));}
+.after>*{max-width:44rem;margin-inline:auto}
+.after h2{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:1.5rem}
+.after h2+ul,.after p+h2{margin-top:0}
+.after p{margin-bottom:1rem}
+.after p+h2{margin-top:4rem}
+.after ul{list-style:none;font-size:1rem;margin-bottom:2rem}
+.after li{padding:.55rem 0;border-top:1px solid rgba(255,246,228,.14);overflow-wrap:anywhere}
+.after li b{display:block;font-weight:600}
+.after li a{display:inline-block;padding:.3rem 0}
+
+/* the flight */
+.fly .stage{display:block;position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;background:#7a1a1c}
+.stage canvas,.stage .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage canvas{opacity:0}
+.stage.live canvas{opacity:1}
+.shade{position:absolute;left:0;right:0;bottom:calc(100% - 100vh);bottom:calc(100% - 100svh);height:30vh;height:30svh;background:linear-gradient(transparent,rgba(12,4,9,.34) 50%,rgba(12,4,9,.62));opacity:0}
+.shade::after{content:'';position:absolute;left:0;right:0;top:100%;height:20vh;background:rgba(12,4,9,.62)}
+.wait{position:absolute;left:0;top:0;height:2px;width:30%;background:var(--ink);animation:wait 1.6s ease-in-out infinite;opacity:0;transition:opacity .3s .4s}
+.stage.busy .wait{opacity:.8}
+@keyframes wait{from{transform:translateX(-100%)}to{transform:translateX(340%)}}
+
+.fly .flight{height:calc(var(--screens,17) * 100vh);height:calc(var(--screens,17) * 100lvh)}
+.fly .sc{position:static;padding:0}
+.fly .sc .still{display:none}
+.fly .sc h1,.fly .sc h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0}
+.fly .sc .txt{position:fixed;z-index:1;left:max(5vw,20px);bottom:calc(100% - 100vh + 6vh);bottom:calc(100% - 100svh + 6svh);max-width:min(32rem,calc(100vw - 96px));padding:0;font-size:clamp(1.0625rem,.25rem + 1.15vw,1.5rem);font-weight:500;line-height:1.5;text-shadow:0 1px 2px rgba(10,3,8,.9),0 0 10px rgba(10,3,8,.75),0 0 26px rgba(10,3,8,.6),0 0 48px rgba(10,3,8,.45);text-wrap:pretty;opacity:0;pointer-events:none;user-select:none;-webkit-user-select:none}
+.fly .sc .txt.r{left:auto;right:max(7vw,76px)}
+.fly .sc .txt.on{pointer-events:auto;user-select:text;-webkit-user-select:text}
+.fly .after{box-shadow:0 -24px 60px rgba(10,3,8,.5)}
+@media (max-width:700px),(max-aspect-ratio:3/4){.shade{height:40vh;height:40svh}.fly .sc .txt,.fly .sc .txt.r{left:20px;right:auto;max-width:calc(100vw - 72px);bottom:calc(100% - 100svh + 28px)}}
+
+/* progress: a thin line with a mark for every scene */
+.rail{position:fixed;z-index:4;right:max(2px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);height:min(484px,calc(100svh - 130px))}
+.rail[hidden]{display:none}
+.rail ol{list-style:none;height:100%;display:flex;flex-direction:column}
+.rail li{flex:1;display:flex;min-height:0}
+.rail button{position:relative;width:44px;height:100%;background:none;border:0;cursor:pointer;color:var(--ink)}
+.rail button::before,.rail button::after{content:'';position:absolute;right:15px;box-shadow:0 0 6px rgba(10,3,8,.7);background:var(--ink)}
+.rail button::before{top:0;bottom:0;width:1px;opacity:.45}
+.rail button::after{top:50%;margin-top:-1px;width:9px;height:2px}
+.rail [aria-current]::after{width:20px;height:4px;margin-top:-2px}
+.rail span{position:absolute;right:42px;top:50%;transform:translateY(-50%);white-space:nowrap;font:600 1rem Inter,sans-serif;text-shadow:var(--soft);opacity:0;pointer-events:none}
+.rail button:focus-visible span{opacity:1}
+@media (max-width:700px){.rail{right:env(safe-area-inset-right)}.rail button::before,.rail button::after{right:7px}.rail [aria-current]::after{width:14px}}
+@media (hover:hover){.rail button:hover span{opacity:1}}
+.rail.gone{visibility:hidden}
+@media print{.fly .flight{height:auto}}
